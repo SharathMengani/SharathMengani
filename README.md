@@ -1,29 +1,24 @@
 <div align="center">
 
-<!-- Banner Image -->
-<img src="1779961465349.jpg" alt="Sharath Chandra Mengani Banner" width="100%" style="border-radius: 10px;" />
+<img src="1779961465349.jpg" alt="Sharath Chandra Mengani" width="100%" />
 
-<br /><br />
+<br />
 
-<!-- Dynamic Typing SVG Header -->
-<a href="https://sharathchandra-portfolio-two.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=90&lines=Hi+%F0%9F%91%8B%2C+I'm+Sharath+Chandra+Mengani;Frontend+Engineer+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+Angular" alt="Typing SVG" />
-</a>
+# Sharath Chandra Mengani
 
-<p align="center">
-  <b>Building fast, scalable, and user-focused web experiences.</b>
-</p>
+**Senior Frontend Engineer • React • Next.js • Angular • TypeScript**
 
-<!-- Social & Portfolio Badges -->
-<p align="center">
-  <a href="https://sharathchandra-portfolio-two.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+*Architecting low-latency, resilient, and user-focused web platforms.*
+
+<p>
+  <a href="https://sharathchandra-portfolio-two.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/sharath-chandra-mengani-816aa418b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/sharath-chandra-mengani-816aa418b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
@@ -31,13 +26,47 @@
 
 ---
 
-### 🧑‍💻 About Me
+### About
 
-```typescript
-const sharath = {
-  role: "Frontend Engineer",
-  location: "India 🇮🇳",
-  currentlyBuilding: "Modern, high-performance web applications",
-  exploring: ["Frontend System Design", "AI-Powered Products", "Micro-Frontends"],
-  coreValues: ["Web Performance", "Accessibility (a11y)", "Developer Experience (DX)"],
-};
+- **Currently:** Engineering B2B AI voice/chat platforms, real-time WebRTC interfaces, and scalable admin systems
+- **Exploring:** Distributed frontend architecture, backend systems (`Node.js` · `PostgreSQL`), and GenAI workflows
+- **Focus:** Rendering performance, deterministic state management, accessibility, and developer experience
+- **Location:** Hyderabad, India
+
+---
+
+### ⚡ Tech Arsenal
+
+**Frontend & UI**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,tailwind,bootstrap&theme=dark" alt="Frontend Stack" />
+</p>
+
+**State & Data Layer**
+<p>
+  <img src="https://img.shields.io/badge/Redux_Toolkit-0F172A?style=flat-square&logo=redux&logoColor=764ABC" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/TanStack_Query-0F172A?style=flat-square&logo=reactquery&logoColor=FF4154" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/Zustand-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="Zustand" />
+  <img src="https://img.shields.io/badge/NgRx-0F172A?style=flat-square&logo=ngrx&logoColor=BA2BD2" alt="NgRx" />
+  <img src="https://img.shields.io/badge/WebSockets_/_WebRTC-0F172A?style=flat-square&logo=webrtc&logoColor=10B981" alt="WebRTC" />
+</p>
+
+**Tooling, Backend & CI/CD**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,git,githubactions,vite,vercel,postman&theme=dark" alt="Tools and Backend" />
+</p>
+
+---
+
+### 🔥 Engineering Focus
+
+- **Real-Time & Streaming UIs** — Low-latency audio/chat handoffs, WebSockets, and optimistic UI updates
+- **Frontend Architecture** — Modular Next.js App Router systems, micro-frontends, and strict TypeScript boundaries
+- **Design Systems** — Accessible, token-driven component libraries built for multi-product scale
+- **Performance & DX** — Core Web Vitals optimization, bundle splitting, and automated CI/CD pipelines
+
+---
+
+<div align="center">
+  <sub>Open to architectural discussions, engineering leadership roles, and high-impact collaborations.</sub>
+</div>

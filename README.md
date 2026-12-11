@@ -1,8 +1,8 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="1779961465349.jpg" alt="Sharath Chandra Mengani" width="100%" />
+<img src="1779961465349.jpg" alt="Sharath Chandra Mengani" width="100%" />
 
-\<br />
+<br />
 
 # Sharath Chandra Mengani
 
@@ -12,9 +12,9 @@
 
 Building scalable, high-performance web applications and real-time user experiences.
 
-\<p>   \<a href="[https://sharath-portfolio-rho.vercel.app/](https://sharath-portfolio-rho.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square\&logo=vercel\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="[https://www.linkedin.com/in/sharath-chandra-mengani-816aa418b/](https://www.linkedin.com/in/sharath-chandra-mengani-816aa418b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/SharathMengani](https://github.com/SharathMengani)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
+<p>   <a href="[https://sharath-portfolio-rho.vercel.app/](https://sharath-portfolio-rho.vercel.app/)">     <img src="[https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-0F172A?style=flat-square\&logo=vercel\&logoColor=white)" alt="Portfolio" />   \</a>   <a href="[https://www.linkedin.com/in/sharath-chandra-mengani-816aa418b/](https://www.linkedin.com/in/sharath-chandra-mengani-816aa418b/)">     <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   </a>   <a href="[https://github.com/SharathMengani](https://github.com/SharathMengani)">     <img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub" />   </a> </p>
 
-\</div>
+</div>
 
 ---
 

@@ -13,13 +13,13 @@
 Building scalable, high-performance web applications and real-time user experiences.
 
 <p>
-  <a href="https://sharath-portfolio-rho.vercel.app/">
+  <a href="https://sharath-portfolio-rho.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/sharath-chandra-mengani-816aa418b/">
+  <a href="https://www.linkedin.com/in/sharath-chandra-mengani-816aa418b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/SharathMengani">
+  <a href="https://github.com/SharathMengani" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
@@ -113,9 +113,9 @@ I'm a Frontend Engineer with **6 years of experience** building modern web appli
 ### Let's Connect & Build Something Great
 
 <p>
-  <a href="https://www.linkedin.com/in/sharath-chandra-mengani-816aa418b/">LinkedIn</a> •
-  <a href="https://github.com/SharathMengani">GitHub</a> •
-  <a href="https://sharath-portfolio-rho.vercel.app/">Portfolio</a>
+  <a href="https://www.linkedin.com/in/sharath-chandra-mengani-816aa418b/" target="_blank">LinkedIn</a> •
+  <a href="https://github.com/SharathMengani" target="_blank">GitHub</a> •
+  <a href="https://sharath-portfolio-rho.vercel.app/" target="_blank">Portfolio</a>
 </p>
 
 <sub>Building better experiences through thoughtful engineering.</sub>
